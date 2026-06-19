@@ -1,0 +1,6 @@
+{
+  "name": "BabelForge Learn Languages",
+  "description": "تطبيق براعم الذكاء لتعليم الأطفال الناطقين بالعربية من عمر 4 إلى 10 سنوات باللعب، كتابة وتتبع الحروف، ألعاب ترتيب الكلمات الكيوت، وتصحيح نطق الأصوات بالـ AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
